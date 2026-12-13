@@ -1,30 +1,23 @@
-# Hey! I'm Ans.
+# My Portfolio
 
-Of course, that's not my *real* name, but it's the username I use on GitHub, YouTube, and pretty much every game I play.
+Yellow! If you got here by clicking on the first project in my portfolio, well... you found the source code for the website you were on? 
 
-I'm 16 years old (born in 2010), from France, with Sri Lankan origins.
+*(Yes, Ik, i put my portfolio in my portfolio.)*
 
-## A Little About Me
+I wanted somewhere to put the stuff I've worked on, what I'm currently learning and all the different ways you can contact me. So I made a little one-page website using HTML and CSS.
 
-I've always loved everything related to computers, whether it's software, hardware, or just building things. Even as a kid, I used to tear apart my toys just to see what was inside, then try to build something new out of the pieces.
+## About the terminal
 
-That's also how I accidentally made a few explosive batteries... But hey, I was a kid! Worst-case scenario, they could've started a *"small"* fire. Don't worry about it.
+I could've just written a paragraph for the "About Me" section, but for whatever reason I thought it'd be funnier if you had to do that 'hack' thingy into my computer to read it.
 
-## What I'm Into Nowadays
+So now, all it takes to gain unauthorized access is `echo "Who am i?"` (im a certified hecker)
 
-Nowadays, I'm really into designing things, especially interfaces, objects, and physical products. I actually plan on starting my own business in the hardware industry someday (or I'll end up as a homeless meth-head. We'll see how things go).
+The whole thing is in [index.html](./index.html). Even the command is just text. The blinking cursor, the flickering titles and the little tilt when you hover over the skills section are all done in [main.css](./main.css).
 
-Anyhow, it's a pleasure to meet you, dear reader.
+## How to run it
 
-*(Please, I need money.)*
+Download the repo, unzip it and open `index.html` in your browser. That's pretty much it.
 
-<img src="images/duck-praying.gif" alt="Duck praying" height="150">
+You'll need an internet connection for the fonts, images, badges and GitHub stats.
 
----
-
-## About This Project
-
-- **Made with:** HTML & CSS
-- **Hosted on:** GitHub Pages
-- **Made for:** Myself, and also to earn points on Phantom.
-- **Made in:** 2026
+I plan on continuing it by adding js script, and a tiny little carousel of my projects previews.
