@@ -6,6 +6,10 @@ Yellow! If you got here by clicking on the first project in my portfolio, well..
 
 I wanted somewhere to put the stuff I've worked on, what I'm currently learning and all the different ways you can contact me. So I made a little one-page website using HTML and CSS.
 
+## Colors and design:
+
+I love design, i like round edges but not *too* much , cuz if it's all bubbly idk, i get an ai feel, anyhow, i like purple and black and that monochromatic style.
+
 ## About the terminal
 
 I could've just written a paragraph for the "About Me" section, but for whatever reason I thought it'd be funnier if you had to do that 'hack' thingy into my computer to read it.
